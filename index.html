@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /><!-- /*font awesome*/ -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- /*Bootstrap*/ -->
+
+    <link rel="stylesheet" href="style.css"><!--  /*CSS*/ -->
+
+    <style>
+      .bt{
+        background-color: red;
+        border-color: red;
+        color: white;
+      }
+      .bt:hover{
+        border-color: red;
+        background-color: transparent;
+        color: red;
+      }
+      
+      .bt1{
+        background-color: white;
+        border-color: white;
+        color: black;
+
+      }
+      .bt1:hover{
+        border-color: white;
+        background-color: transparent;
+        color: white;
+      }
+      .a{
+        background-image: url(/images/h88.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+      }
+      .b{
+        color: white;
+        margin-left: 100px;
+        padding-top: 180px;        
+      }
+      .b h4{
+        font-size: 50px;
+      }
+      .b h1{
+        font-size: 90px;
+      }
+      @media(max-width:600px){
+        .b h1{
+          font-size: 40px;
+        }
+        .nav-item i{
+          
+          display: none;
+          /* visibility: hidden; */
+        }
+      }
+      .w{
+        text-align: center;
+        padding-top: 50px;
+      }
+      .bt2{
+        border-color: brown;
+      }
+      .bt2:hover{
+        background-color: brown;
+        color: white;
+      }
+      @media(max-width:600px){
+        .row img{
+          height: 250px;
+          width: 200px;
+        }
+        .row h6{
+          font-size: 10px;
+        }
+      }
+      .row{
+        margin: 90px;
+      }
+      .e{
+        margin-top: 30px;
+      }
+      .p{
+        color: brown;
+        margin-top: 30px;
+      }
+      .div3{
+        height: 1px;
+        width: 90px;
+        border-style: solid;
+        border-width: 1px;
+        border-color: brown;
+        margin-bottom: 30px;
+        margin-top: 30px;
+      }
+      .d{
+        height: 280px;
+        width: 350px;
+        border-style: solid;
+        border-color: brown;
+        position: relative;
+      }
+      .im{
+        position: absolute;
+        top: 30px;
+        left: 30px;
+      }
+      .parg{
+        text-align: justify;
+      }
+      .h{
+        text-align: center;
+      }
+      .i2{
+        position: relative;
+      }
+      .hd{
+        border-style: solid;
+        border-color: black;
+         text-align: center;
+        width:40%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        color: white;
+        background-color: black;
+        position: absolute;
+        bottom: 0;
+      }
+      .i3{
+        margin-top: 30px;
+      }
+      .i3{
+        position: relative;
+        
+      }
+      .i4{
+        position: relative;
+       
+      }
+      .ih1{
+        border-style: solid;
+        border-color: black;
+        text-align: center;
+        width:50%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        color: white;
+        background-color: black;
+        position: absolute;
+        bottom: 0;
+      }
+      .j1{
+        position: relative;
+      }
+      .jh1{
+        border-style: solid;
+        border-color: black;
+        text-align: center;
+        width:30%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        color: white;
+        background-color: black;
+        position: absolute;
+        bottom: 0;
+      }
+      .j2{
+        position: relative;
+        margin-top: 30px;
+      }
+      
+      .j3{
+        position: relative;
+      }
+      .jh3{
+        border-style: solid;
+        border-color: black;
+        width:50%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        text-align: center;
+        color: white;
+        background-color: black;
+        position: absolute;
+        bottom: 0;
+      }
+      .bt5{
+        border-color: brown;
+        color: brown;
+      }
+      .bt5:hover{
+        background-color: brown;
+        color: white;
+      }
+      .bt6{
+        margin-top: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .sub{
+        color: rgb(13, 140, 190);
+      }
+      .card-img{
+        height: 100px;
+        width: 100px;
+        border-radius: 50%;
+      }
+      .image{
+        display: flex;
+        justify-content: center;
+      }
+      .t{
+        text-align: center;
+      }
+      .name{
+        text-align: center;
+      }
+      .contnt{
+        padding: 25px;
+      }
+      .contnt p{
+        text-align: justify;
+      }
+      .test{
+        margin-left: 150px;
+      }
+      .about{
+        background-color: black;
+        color: white;
+        padding-top: 8px;
+        padding-bottom: 3px;
+      }
+      .bt8{
+        background-color: orange;
+      }
+      .icon{
+        display: flex;
+        justify-content: space-between;
+      }
+      .txt{
+        text-align: justify;
+      }
+      .link a{
+        text-decoration: none;
+        color: white;
+      }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <img src="/images/h99.jpg" style="height: 50px; width: 50px;" class="logo ms-5">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active me-5" aria-current="page" href="#">ABOUT</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link me-5" href="#">WORK</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link me-5" href="#">PRESS+TESTIMONAL</a>
+              </li>
+              <li class="nav-item me-5">
+                <button class="bt p-2">CONTACT</button>
+              </li>
+              <li class="nav-item me-5">
+                <i class="fa-brands fa-facebook-f fa-2x" style="color: #a9d6ea;">
+                </i>  
+              </li>
+              <li class="nav-item me-5">
+                <i class="fa-brands fa-instagram fa-2x" style="color: #a9d6ea;"></i>
+              </li>
+              <li class="nav-item me-5">
+                <i class="fa-brands fa-twitter fa-2x" style="color: #a9d6ea;"></i>
+            </li>
+            </ul>
+        </div>
+          </div>
+      </nav>
+
+          <div class="a">
+            <div class="b">
+            <h4>WELCOME TO</h4>
+            <h1>PETEL<br> PARADISE</h1>
+            <button class="bt1 p-2">CONTACT</button>
+            </div>
+          </div>
+
+          <div class="row m-5">
+            <h3 class="w">OUR WORK</h3>
+           <div class="col-md-4">
+                <img src="/images/h0.jpg" height="300px" width="400px">
+                <h6>ROMANTIC BLISS</h6>
+                <button class="bt2 p-2">VIEW WORK</button>
+            </div>
+              
+            <div class="col-md-4">
+                <img src="/images/h9.webp" height="300px" width="400px">
+                <h6>SUNSET SERENADE</h6>
+                <button class="bt2 p-2">VIEW WORK</button>
+            </div>  
+
+            <div class="col-md-4">
+                <img src="/images/h00.jpg" height="300px" width="400px">
+                <h6>PURE ELEGANCE</h6>
+                <button class="bt2 p-2">VIEW WORK</button>
+            </div>
+          </div>
+
+
+          <div class="row">
+            <div class="col-md-6">
+              <div class="d">
+                   <img src="/images/h2.webp" height="280px" width="350px" class="im">
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h5 class="e">ABOUT</h5>
+              <h3 class="p">PETEL PARADISE</h3>
+              <div class="div3"></div>
+              <p class="parg">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo quae accusamus quaerat nesciunt sit, distinctio libero? Error assumenda libero maiores excepturi aliquam at? Consequuntur, illo? Ad unde iste perspiciatis. Velit, atque distinctio.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae accusamus, voluptatum, eum expedita earum at deleniti voluptate ullam perferendis aut exercitationem sed distinctio dicta enim recusandae consequuntur iste inventore reiciendis!
+              </p>
+            </div>
+          </div>
+
+          <div class="row">
+            <h3 class="h">OUR GALLERY</h3>
+            <div class="col-md-6">
+              <div class="i4">
+                  <img src="/images/h3.jpg" height="1000px" width="600px">
+                  <div class="ih1"><h6>FROSTED BLOOMS</h6></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+             <div class="i2">
+                  <img src="/images/h4.jpg" height="400px" width="400px" class="i1">
+                   
+                  <div class="hd"><h6>THE SECRET GARDEN</h6></div>
+             </div>
+              <div class="i3">
+                <img src="/images/h6.jpeg" height="400px" width="400px">
+                <div class="hd">
+                  <h6>HEAVENLY HARMONY</h6>
+                </div>
+              </div> 
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-md-6">
+              <div class="j1">
+                <img src="/images/h1.webp" height="420px" width="380px">
+                <div class="jh1"><h6>TIMELESS TREASURE</h6></div>
+              </div>
+              <div class="j2">
+                <img src="/images/h7.avif" height="400px" width="380px">
+                <div class="jh1"><h6>BLUSHING BEAUTY</h6></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="j3">
+                <img src="/images/h8.jpg" height="960px" width="600px">
+                <div class="jh3"><h6>MIDNIGHT MAGIC</h6></div>
+              </div>
+            </div>
+            <div class="bt6">
+                  <button class="bt5 p-2">VIEW ALL WORK</button>
+            </div>
+          </div>
+
+
+          <div class="row test">
+            <h1 class="t">TESTIMONIAL</h1>
+            <p>What people are saying</p>
+            <div class="col-md-3 abc">
+              <div class="box border border-light shadow">
+              <div class="card" style="width: 300px; height: 500px;">
+                <div class="image mt-5"><img src="/images/b1.jpeg" class="card-img"></div>
+                <div class="card-body">
+                  <div class="name"><h5 class="card-title">Jishna M</h5></div>
+                  <div class="contnt"><h6 class="sub pt-3 pb-3">Full Stack Developer</h6>
+                  <p class="card-text">" Some quick example text to build on the card title and make up the bulk of the card's content.</p></div>
+                </div>
+              </div>
+              </div>
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-3 abc">
+              <div class="box border border-light shadow">
+              <div class="card" style="width: 300px; height: 500px;">
+                <div class="image mt-5"><img src="/images/b2.jpeg" class="card-img"></div>
+                <div class="card-body">
+                  <div class="name"><h5 class="card-title">John Smith</h5></div>
+                  <div class="contnt"><h6 class="sub pt-3 pb-3">Gaphic Designer</h6>
+                  <p class="card-text">" Some quick example text to build on the card title and make up the bulk of the card's content.</p></div>
+                </div>
+              </div>
+              </div>
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-3 abc">
+              <div class="box border border-light shadow">
+              <div class="card" style="width: 300px; height: 500px;">
+                <div class="image mt-5"><img src="/images/b3.jpg" class="card-img"></div>
+                <div class="card-body">
+                  <div class="name"><h5 class="card-title">Adam John</h5></div>
+                  <div class="contnt"><h6 class="sub pt-3 pb-3">  Marketing Specialist</h6>
+                  <p class="card-text">" Some quick example text to build on the card title and make up the bulk of the card's content.</p></div>
+                </div>
+              </div>
+            </div>
+            </div>
+            <div class="col-md-1"></div>
+          </div>
+
+          <div class="about">
+          <div class="row">
+            <div class="col-md-6">
+              <h5>About Us</h5>
+              <p class="txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, nulla dolor quos asperiores veniam quam numquam illo. Itaque iusto, distinctio soluta ad architecto sequi explicabo sed asperiores earum fugit quos!Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, ab? Beatae asperiores obcaecati corrupti, quis non laborum accusamus incidunt dicta fugit earum dolor consequuntur dignissimos veritatis odio quae? Error autem officiis velit, minus ratione corporis dolorem expedita animi minima laboriosam blanditiis ea distinctio, perferendis veniam ducimus veritatis. Adipisci, porro neque.
+              </p>
+            </div>
+              <div class="col-md-1"></div>
+                <div class="col-md-2">
+                    <h5>Navigation</h5>
+                    <div class="link">
+                    <a href="">Home</a><br>
+                    <a href="">About</a><br>
+                    <a href="">Service</a><br>
+                    <a href="">Contact</a><br>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <div class="ip d-flex">
+                    <input type="email" placeholder="Email" class="form-control w-100">
+                    <button class="bt8 p-2 ms-4">Subscribe</button>
+                    </div>
+                    <div class="icon mt-4">
+                    <i class="fa-brands fa-instagram fa-2x" style="color: #a9d6ea;"></i>
+                    <i class="fa-brands fa-twitter fa-2x" style="color: #a9d6ea;"></i>
+                    <i class="fa-brands fa-facebook-f fa-2x" style="color: #a9d6ea;"></i>
+                    </div>
+                  </div>
+              
+          </div>
+          </div>
+</body>
+</html>
